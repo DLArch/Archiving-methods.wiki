@@ -21,5 +21,3 @@ namespace Method
     }
 }
 ```
-2. 
-2. 
