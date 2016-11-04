@@ -2,7 +2,7 @@ If you want to develop methods, you need to follow some rules:
 
 * DLL
 
-1. You need make class with constructor:
+1. You need make ```class``` with constructor:
 ```CSHARP
 using System;
 namespace Method
@@ -18,4 +18,3 @@ namespace Method
 ```
 2. 
 2. 
-1.
