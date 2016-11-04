@@ -5,7 +5,6 @@ If you want to develop methods, you need to follow some rules:
 1. You need make class with constructor:
 ```CSHARP
 using System;
-
 namespace Method
 {
     public class Method
@@ -17,5 +16,6 @@ namespace Method
     }
 }
 ```
+
 2. 
 3. 
