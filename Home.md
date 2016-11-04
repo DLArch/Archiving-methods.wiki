@@ -1,4 +1,4 @@
 This's part of DLA(Dynamic Link Archivator) for compress and decompress information. In this section you can **download** additional **methods for zip/unzip** or up to date already downloaded methods.
 
 * [For Contributors]()
-* [For Developers]()
+* [For Developers](https://github.com/MTKPMP12-13/Archiving-methods/wiki/For-Developers)
