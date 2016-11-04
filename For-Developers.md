@@ -9,10 +9,11 @@ namespace Method
 {
     public class Method
     {
-        ///
-        /// If Zip true, we need to call zip algorithm else unzip
-        /// Path - Path to file.
-        ///
+        /// <summary>
+        /// If Zip true, we need to call zip algorithm else unzip.
+        /// </summary>
+        /// <param name="Path"> Path - Path to file. </param>
+        /// <param name="Zip"> Show operation. True = zip. </param>
         public Method(ref string Path, bool Zip)
         {
             ;
