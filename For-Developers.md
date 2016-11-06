@@ -1,5 +1,3 @@
-# For Developers
-
 If you want to develop methods, you need to follow some rules:
 
 * DLL
