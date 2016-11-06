@@ -19,9 +19,40 @@ namespace Method
         /// <param name="ZipFlag"> Flag of method. If ZipFlag = true then need to call zip method </param>
         public Method(System.IO.Stream InputFileStream, System.IO.Stream OutputFileStream, bool ZipFlag)
         {
-            System.IO.BinaryReader BinFileReader = new System.IO.BinaryReader(InputFileStream);
-            System.IO.BinaryWriter BinFileWriter = new System.IO.BinaryWriter(OutputFileStream);
+            this.BinFileReader = new System.IO.BinaryReader(InputFileStream);
+            this.BinFileWriter = new System.IO.BinaryWriter(OutputFileStream);
+
+            if (ZipFlag)
+            {
+                Compress();
+            }
+            else
+            {
+                DeCompress();
+            }
+        }
+        private void Compress()
+        {
+            ;
+        }
+        private void DeCompress()
+        {
+            for (; this.BinFileReader.BaseStream.Position < this.BinFileReader.BaseStream.Length;)
+            {
+                this.BinFileWriter.Write(this.BinFileReader.ReadByte());
+            }
+        }
+        private System.IO.BinaryReader BinFileReader
+        {
+            get;
+            set;
+        }
+        private System.IO.BinaryWriter BinFileWriter
+        {
+            get;
+            set;
         }
     }
 }
+
 ```
