@@ -2,3 +2,4 @@ This's part of DLA(Dynamic Link Archivator) for compress and decompress informat
 
 * [For Contributors](https://github.com/MTKPMP12-13/Archiving-methods/wiki/For-Contributors)
 * [For Developers](https://github.com/MTKPMP12-13/Archiving-methods/wiki/For-Developers)
+* [Download](https://github.com/MTKPMP12-13/Stable_copy)
