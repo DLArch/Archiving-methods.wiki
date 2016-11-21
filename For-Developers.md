@@ -71,6 +71,7 @@ namespace Method
     }
 }
 ```
+ * Put your .dll into Assemblys folder
 * JS
  * You need make class with constructor:
 
