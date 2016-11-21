@@ -2,7 +2,7 @@ If you want to develop methods, you need to follow some rules:
 
 * DLL
 
- * You need to make project with **Portable Class Library** (PCL) (For realize MVVM pattern and more secure) and put your `.dll` into Assemblys folder
+ * You need to make project with **Portable Class Library** (PCL) (For realize MVVM pattern and more secure) and put your `.dll` into `Assemblys` folder
  * You need make class with constructor:
 ```CSharp
 using System;
